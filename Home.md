@@ -1,6 +1,6 @@
 Welcome to the bpp-tutorial wiki!
 
-## [Main hypotheses of Bpp]
+## [Main hypotheses of Bpp](https://github.com/Pas-Kapli/bpp-tutorial/wiki/BPP-Assumptions)
 
 ## [Basic Linux Introduction](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Basic-introduction-to-linux)
 
