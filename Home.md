@@ -8,6 +8,12 @@ Welcome to the bpp-tutorial wiki!
 
 ## Species Tree inference
 
-### [Species Tree Inference control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-Species-Tree-Inference)
+### [Control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-Species-Tree-Inference)
 
-### [Species Tree Inference output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
+### [Output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
+
+## Parameter Estimation under the MSCi
+
+### [Control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-Species-Tree-Inference)
+
+### [Output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
