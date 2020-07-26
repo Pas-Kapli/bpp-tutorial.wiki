@@ -16,12 +16,12 @@ SampleName10 SpeciesName
 ```
 *The spaces between the `SampleName` and the `SpeciesName` can be space(s) or tab(s) or a mixture of the two characters. 
 
-!!!!here is an example Imap file for the  East Asia brown frogs.
+!!!!here is an example Imap file for the  East Asia brown frogs Imap_frogs.txt.
 
 
 ## Sequence file
 
-Bpp takes as input a single file containing all the aligned loci of the dataset. In this file, the alignments are arranged one after the other (in contrast to other phylogenetic software that usually concatenate them one next to the other).
+Bpp takes as input a single file containing all the aligned loci of the dataset. In this file, the alignments are arranged one after the other, in contrast to other phylogenetic software that usually concatenate them one next to the other.
 
 The **sequence file format** is as follows:
 
@@ -34,7 +34,7 @@ SpeciesName^SampleName3     GGAGCCAACAGAGTTTAACGTTCT...
 SpeciesName^SampleName4     GGAGCCAACAGAGTTTAACGTTCT...
 SpeciesName^SampleName5     GGAGCCAACAGAGTTTAACGTTCT...
 SpeciesName^SampleName6     GGAGCCAACAGAGTTTAACGTTCT...
-SpeciesName^SampleNameE7     GGAGCcAACAGAGTTTAACGTTCT...
+SpeciesName^SampleName7     GGAGCCAACAGAGTTTAACGTTCT...
 SpeciesName^SampleName8     GGAGCCAACAGAGTTTAACGTTCT...
 SpeciesName^SampleName9     GGAGCCAACAGAGTTTAACGTTCT...
 SpeciesName^SampleName10    GGAGCCAACAGAGTTTAACGTTCT...
@@ -57,10 +57,27 @@ SpeciesName^SampleName10    TCCCTTTCTCGGGCATTG...
 .
 
 ```
+The `SpeciesName` and `SampleName` correspond to those provided in the Imap file shown above. 
 
-For large datasets, it is challenging to create the input file manually but is very easy with the help of some scripting. 
+### Prepare sequence file for large datasets
 
+Preparing the sequence file will need a manual approach which might be a challenging task for large datasets. Below is an example of how we can convert a collection of independent[phylip formatted](http://scikit-bio.org/docs/0.5.0/generated alignment files into one a BPP sequence input file. 
 
+In a folder containing the desired phylip alignments, we run the following for loop. This adds all alignments in a single file with two spaces between each alignment. 
 
+!!!!!!!Here is a folder containing four alignment files for the frog data FROGDATA
 
-steps of imap file
+```
+for i in *phy; do cat ${i}; printf '\n%.0s' {1..2}; done > bpp_sequence_file.phy
+```
+
+Next, we want to change the sample names according to the BPP sequence format. That is easily done using bash with a `sed` command.
+
+To rename a single species the command would look like this:
+```
+sed -i "s/^SampleName /SpeciesName^SampleName/g" bpp_sequence_file.phy
+```
+
+!!!!!!!!Here is a bash script with the `sed` commands for the frog data rename_frog.sh
+
+### !!!! Having prepared the sequence and the imap file we can move to the [**preparation of the control.file**]()
