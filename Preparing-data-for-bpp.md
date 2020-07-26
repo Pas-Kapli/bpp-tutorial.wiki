@@ -80,4 +80,4 @@ sed -i "s/^SampleName /SpeciesName^SampleName/g" bpp_sequence_file.phy
 
 !!!!!!!!Here is a bash script with the `sed` commands for the frog data rename_frog.sh
 
-### !!!! Having prepared the sequence and the imap file we can move to the [**preparation of the control.file**]()
+### !!!! Having prepared the sequence and the imap file we can move to the [**preparation of the control.file**](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-Species-Tree-Inference)
