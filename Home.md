@@ -8,7 +8,7 @@ Welcome to the bpp-tutorial wiki!
 
 ## Species Tree inference
 
-### [Control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-Species-Tree-Inference)
+### [Control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-For-Species-Tree-Inference)
 
 ### [Output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
 
