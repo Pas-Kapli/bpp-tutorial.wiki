@@ -2,6 +2,9 @@ Welcome to the bpp-tutorial wiki!
 
 ## [Basic Linux Introduction](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Basic-introduction-to-linux)
 
-## [Bpp assumptions](https://github.com/Pas-Kapli/bpp-tutorial/wiki/BPP-Assumptions)
+## [BPP assumptions](https://github.com/Pas-Kapli/bpp-tutorial/wiki/BPP-Assumptions)
 
-## [Preparing your data for Bpp](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Preparing-data-for-bpp)
+## [Imap and Sequence input files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Preparing-data-for-bpp)
+
+## [Control file for Species Tree Inference](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-Species-Tree-Inference)
+
