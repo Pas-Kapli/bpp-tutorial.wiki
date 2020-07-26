@@ -1,3 +1,66 @@
-steps for sequence file
+## Imap file
+The imap file is a two-column file the contains the assignment of the samples to species. In the first column of the file are the names of the samples followed by the species name it corresponds to. Each sample name needs to be the same across loci. 
+
+The **Imap file format** is as follows:
+```
+SampleName1  SpeciesName
+SampleName2  SpeciesName
+SampleName3  SpeciesName
+SampleName4  SpeciesName
+SampleName5  SpeciesName
+SampleName6  SpeciesName
+SampleName7  SpeciesName
+SampleName8  SpeciesName
+SampleName9  SpeciesName
+SampleName10 SpeciesName
+```
+*The spaces between the `SampleName` and the `SpeciesName` can be space(s) or tab(s) or a mixture of the two characters. 
+
+!!!!here is an example Imap file for the  East Asia brown frogs.
+
+
+## Sequence file
+
+Bpp takes as input a single file containing all the aligned loci of the dataset. In this file, the alignments are arranged one after the other (in contrast to other phylogenetic software that usually concatenate them one next to the other).
+
+The **sequence file format** is as follows:
+
+```
+[#SEQUENCES LOCUS1] [#ALIGNMENT_SITES_LOCUS1]
+
+SpeciesName^SampleName1     GGAGCCAACAGAGTTTAACGTTCT...
+SpeciesName^SampleName2     GGAGCCAACAGAGTTTAACATTCT...
+SpeciesName^SampleName3     GGAGCCAACAGAGTTTAACGTTCT...
+SpeciesName^SampleName4     GGAGCCAACAGAGTTTAACGTTCT...
+SpeciesName^SampleName5     GGAGCCAACAGAGTTTAACGTTCT...
+SpeciesName^SampleName6     GGAGCCAACAGAGTTTAACGTTCT...
+SpeciesName^SampleNameE7     GGAGCcAACAGAGTTTAACGTTCT...
+SpeciesName^SampleName8     GGAGCCAACAGAGTTTAACGTTCT...
+SpeciesName^SampleName9     GGAGCCAACAGAGTTTAACGTTCT...
+SpeciesName^SampleName10    GGAGCCAACAGAGTTTAACGTTCT...
+.
+.
+
+[#SEQUENCES LOCUS2] [#ALIGNMENT_SITES_LOCUS2]
+
+SpeciesName^SampleName1     TCCCTTTCTCGGGCATTG...
+SpeciesName^SampleName2     TCCCTTTCTCGGGCATTG...
+SpeciesName^SampleName3     TCCCTTTCTCRGGCATTG...
+SpeciesName^SampleName4     TCCCTTTCTCGGGCATTG...
+SpeciesName^SampleName5     TCCCTTTCTCGGGCATTG...
+SpeciesName^SampleName6     TCCCTTTCTCGGGCATTG...
+SpeciesName^SampleName7     TCCCTTTCTCGGGCATTG...
+SpeciesName^SampleName8     TCCCTTTCTCGGGCATTG...
+SpeciesName^SampleName9     TCCCTTTCTCGGGCATTG...
+SpeciesName^SampleName10    TCCCTTTCTCGGGCATTG...
+.
+.
+
+```
+
+For large datasets, it is challenging to create the input file manually but is very easy with the help of some scripting. 
+
+
+
 
 steps of imap file
