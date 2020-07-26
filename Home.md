@@ -6,5 +6,8 @@ Welcome to the bpp-tutorial wiki!
 
 ## [Imap and Sequence input files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Preparing-data-for-bpp)
 
-## [Control file for Species Tree Inference](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-Species-Tree-Inference)
+## Species Tree inference
 
+### [Species Tree Inference control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-Species-Tree-Inference)
+
+### [Species Tree Inference output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
