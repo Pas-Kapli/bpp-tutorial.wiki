@@ -16,7 +16,7 @@ SampleName10 SpeciesName
 ```
 *The spaces between the `SampleName` and the `SpeciesName` can be space(s) or tab(s) or a mixture of the two characters. 
 
-!!!!here is an example Imap file for the  East Asia brown frogs Imap_frogs.txt.
+Download the Imap file for the Brown Frogs [Imap_frogs.txt.]()
 
 
 ## Sequence file
@@ -61,11 +61,11 @@ The `SpeciesName` and `SampleName` correspond to those provided in the Imap file
 
 ### Prepare sequence file for large datasets
 
-Preparing the sequence file will need a manual approach which might be a challenging task for large datasets. Below is an example of how we can convert a collection of independent[phylip formatted](http://scikit-bio.org/docs/0.5.0/generated alignment files into one a BPP sequence input file. 
+Preparing the sequence file will need a manual approach which might be a challenging task for large datasets. Below is an example of how we can convert a collection of independent [phylip formatted](http://scikit-bio.org/docs/0.5.0/generated/skbio.io.format.phylip.html) files into one a BPP sequence input file. 
 
 In a folder containing the desired phylip alignments, we run the following for loop. This adds all alignments in a single file with two spaces between each alignment. 
 
-!!!!!!!Here is a folder containing four alignment files for the frog data FROGDATA
+Download a zip folder containing the [four alignment files]()
 
 ```
 for i in *phy; do cat ${i}; printf '\n%.0s' {1..2}; done > bpp_sequence_file.phy
@@ -78,6 +78,8 @@ To rename a single species the command would look like this:
 sed -i "s/^SampleName /SpeciesName^SampleName/g" bpp_sequence_file.phy
 ```
 
-!!!!!!!!Here is a bash script with the `sed` commands for the frog data rename_frog.sh
+Download a bash script with the `sed` commands for the frog data [create_frog_seqfile.sh]()
 
-### !!!! Having prepared the sequence and the imap file we can move to the [**preparation of the control.file**](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-Species-Tree-Inference)
+If for any reason you haven't managed to create it here is the fomatted [Seqfile]() for BPP
+
+## Next, learn how to format the control file for [Species Tree inference](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-For-Species-Tree-Inference)
