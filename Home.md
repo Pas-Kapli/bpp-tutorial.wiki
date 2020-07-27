@@ -6,13 +6,15 @@ Welcome to the bpp-tutorial wiki!
 
 ## [Imap and Sequence input files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Preparing-data-for-bpp)
 
-## Species Tree inference
+## Species Tree inference for the Brown Frogs
 
 ### [Control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-For-Species-Tree-Inference)
 
 ### [Output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
 
-## Parameter Estimation under the MSCi
+## Parameter Estimation under the MSCi for five *Saccharomyces* species
+
+### [Baground information](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parameter-Estimation-under-the-MSCi)
 
 ### [Control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/A00-MSCi)
 
