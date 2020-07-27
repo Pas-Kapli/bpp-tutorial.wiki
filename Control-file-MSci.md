@@ -1,6 +1,5 @@
-The control file for the parameter estimation under the MSC or MSCi (A00) is similar to the previous exercise. It differs in three main points: Analysis mode, species&tree, and for the MSCi model the addition of the phiprior. 
-
-The Imap and the sequence files are prepared in exactly the same way as we described [before](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Preparing-data-for-bpp). Use the links to download the yeast [Imap]() and [Seqfile]().
+The control file for the parameter estimation under the MSC or MSCi (A00) is similar to the previous exercise.
+It differs in three main points: [Analysis mode](#1.-Analysis-mode), [species&tree](#2.-species&tree), and for the MSCi model the addition of the [phiprior](3.-phiprior). 
 
 ## 1. Analysis mode
 
@@ -11,7 +10,6 @@ To achieve that we use the following two lines in the control file:
 ```
    speciesdelimitation = 0
    speciestree = 0
-
 ```
 
 ## 2. species&tree
@@ -32,9 +30,10 @@ define B as Scer,Smik
 define C as Scer,Skud
 define R as Scer,Sbay
 
-# define a hybridization event on edge C-X, coming from edge W-R, and label it as H (the node on C-X) and Y (the node on W-R). Both get a tau parameter (first yes corresponds to H-X), and phi=0.4 (corresponds to H-X)
+# define a hybridization event
 hybridization Sbay R, Skud C as H D tau=yes,no phi=0.4
 ```
+
 A txt version of the file above is here [file]()
 
 To create the network in newick under this description we execute:
@@ -49,11 +48,16 @@ The extended newick representation of the network is:
 ((((Scer,Spar)A,Smik)B,(H[&phi=0.600000,tau-parent=no],Skud)D)C, (Sbay)H[&phi=0.400000,tau-parent=yes])R;
 ```
 
-And here is an illustration:
+And here is the illustration:
 
 ![yeast species network](https://raw.githubusercontent.com/xflouris/assets/master/bpp/yeast/yeast-5.png)
 
-
+We copy the newick tree in the `species&tree` parameter and fill in the rest of the information:
+```
+  species&tree = 5 Scer Spar Smik Skud Sbay
+                   1    1    1    1    1
+                   ((((Scer,Spar)A,Smik)B,(H[&phi=0.600000,tau-parent=no],Skud)D)C, (Sbay)H[&phi=0.400000,tau-parent=yes])R;
+```
 
 ## 3. phiprior 
 
@@ -68,35 +72,37 @@ Since we don't have other information regarding the phi parameter for the yeast 
 
 Assembling all the information in the control file (check previous pages for the "Input/Output" and "MCMC sampling parameters") [here](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-For-Species-Tree-Inference) would look like this:
 
-```
-          seed =  -1
+Take a note at the definition of the `theta` parameter. The purpose of the analysis is to calculate the MSci parameters, among which is the theta. To achieve that we add the "e" after the alpha and beta of the prior, i.e., "thetaprior = 3 0.04 **e**"
 
-       seqfile = Rokas2003-5species.phy
+```
+      seed =  -1
+
+      seqfile = Rokas2003-5species.phy
       Imapfile = Rokas2003-5species-Imap.txt
-       outfile = out.txt
+      outfile = out.txt
       mcmcfile = mcmc.txt
 
-   speciesdelimitation = 0
-   speciestree = 0
+      speciesdelimitation = 0
+      speciestree = 0
 
-   species&tree = 5 Scer Spar Smik Skud Sbay
-                   1    1    1    1    1
-                   ((((Scer,Spar),Smik),(Skud,(Sbay)H[&phi=0.5,&tau-parent=no])),H[&tau-parent=yes])R;
+      species&tree = 5 Scer Spar Smik Skud Sbay
+                        1    1    1    1    1
+                   ((((Scer,Spar)A,Smik)B,(H[&phi=0.600000,tau-parent=no],Skud)D)C, (Sbay)H[&phi=0.400000,tau-parent=yes])R;
 
 
-       usedata = 1    * 0: no data (prior); 1:seq like
-         nloci = 106  * 29    * number of data sets in seqfile
+      usedata = 1
+      nloci = 106  
+      cleandata = 0
+      model = JC69
 
-     cleandata = 0    * remove sites with ambiguity data (1:yes, 0:no)?
+      thetaprior = 3 0.04 e
+      tauprior = 3 0.2
+      phiprior = 1 1
 
-    thetaprior = 3 0.04 e   # gamma(a, b) for theta
-      tauprior = 3 0.2  # gamma(a, b) for root tau & Dirichlet(a) for other tau's
-       phiprior = 1 1
-
-         print = 1 0 0 0   * MCMC samples, locusrate, heredityscalars Genetrees
-        burnin = 10000
+      print = 1 0 0 0
+      burnin = 8000
       sampfreq = 2
-       nsample = 100000
+      nsample = 100000
 ```
 
-Next, [run BPP and checkout the output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-files-MSci)
+# Next, [run BPP and checkout the output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-files-MSci)
