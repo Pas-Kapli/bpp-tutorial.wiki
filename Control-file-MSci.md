@@ -105,4 +105,4 @@ Take a note at the definition of the `theta` parameter. The purpose of the analy
       nsample = 100000
 ```
 
-# Next, [run BPP and checkout the output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-files-MSci)
+## Next, [run BPP and checkout the output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-files-MSci)
