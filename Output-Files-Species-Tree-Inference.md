@@ -39,7 +39,7 @@ ii) the information given at the `species&tree` parameter in the control file.
 
 #### During the MCMC sampling 
 
-iii) Performance traits and current estimates of some parameters are printed that can help in evaluating the efficiency of the run
+iii) Progress of the analysis, performance traits and current estimates of some parameters are printed that can help in evaluating the efficiency of the run
 
 #### At the end of the MCMC sampling 
 
@@ -49,89 +49,51 @@ v) Majority-rule consensus tree and the most frequent tree with posterior probab
 
 
 ```
-                     Gage    Gspr    thet     tau     mix lrht  phi   pi qmat alfa mubr nubr mu_i nu_i brte
-Current Pjump:     0.67346 0.29618 0.00000 0.21683 0.28250   -    -    -    -    -    -    -    -    -    -
-Current finetune: 17.40649 0.00015 0.00001 0.00072 0.35133   -    -    -    -    -    -    -    -    -    -
-New finetune:     60.65609 0.00015 0.00000 0.00050 0.32778   -    -    -    -    -    -    -    -    -    -
-
-
-                      Gage    Gspr    thet     tau     mix lrht  phi   pi qmat alfa mubr nubr mu_i nu_i brte
-Current Pjump:     0.67288 0.29932 0.00000 0.18800 0.34050   -    -    -    -    -    -    -    -    -    -
-Current finetune: 60.65609 0.00015 0.00000 0.00050 0.32778   -    -    -    -    -    -    -    -    -    -
-New finetune:     99.00000 0.00015 0.00000 0.00030 0.38113   -    -    -    -    -    -    -    -    -    -
-
-   0%  0.67 0.30 0.00 0.25 0.26 0.1480   0.0008   1697.74232  -3138.38344  0:13
-
-                      Gage    Gspr    thet     tau     mix lrht  phi   pi qmat alfa mubr nubr mu_i nu_i brte
-Current Pjump:     0.67329 0.30363 0.00000 0.25000 0.25800   -    -    -    -    -    -    -    -    -    -
-Current finetune: 99.00000 0.00015 0.00000 0.00030 0.38113   -    -    -    -    -    -    -    -    -    -
-New finetune:     99.00000 0.00015 0.00000 0.00024 0.32091   -    -    -    -    -    -    -    -    -    -
-
-   5%  0.67 0.30 0.00 0.26 0.33 0.1380   0.0008   1672.38539  -3138.91705  0:30
-  10%  0.67 0.30 0.00 0.26 0.33 0.1413   0.0008   1598.66284  -3138.83013  0:48
-  15%  0.67 0.30 0.00 0.26 0.33 0.1394   0.0008   1766.03648  -3138.82064  1:08
-  20%  0.67 0.30 0.00 0.26 0.33 0.1447   0.0008   1643.12516  -3138.87327  1:27
-  25%  0.67 0.30 0.00 0.26 0.33 0.1476   0.0008   1564.52412  -3138.82742  1:47
-  30%  0.67 0.30 0.00 0.26 0.33 0.1478   0.0008   1615.05933  -3138.80704  2:06
-  35%  0.67 0.30 0.00 0.26 0.33 0.1461   0.0008   1698.68507  -3138.97020  2:25
-  40%  0.67 0.30 0.00 0.26 0.33 0.1442   0.0008   1630.83021  -3138.97906  2:45
-  45%  0.67 0.30 0.00 0.26 0.33 0.1470   0.0008   1728.12974  -3139.03273  3:05
-  50%  0.67 0.30 0.00 0.26 0.33 0.1469   0.0008   1583.33377  -3139.04160  3:27
-  55%  0.67 0.30 0.00 0.26 0.33 0.1481   0.0008   1659.73503  -3138.99175  3:48
-  60%  0.67 0.30 0.00 0.26 0.33 0.1481   0.0008   1640.07499  -3139.00797  4:09
-  65%  0.67 0.30 0.00 0.26 0.33 0.1485   0.0008   1634.95060  -3138.98076  4:30
-  70%  0.67 0.30 0.00 0.26 0.33 0.1472   0.0008   1664.49662  -3139.02641  4:52
-  75%  0.67 0.30 0.00 0.26 0.33 0.1474   0.0008   1657.20824  -3138.98267  5:14
-  80%  0.67 0.30 0.00 0.26 0.33 0.1481   0.0008   1580.28363  -3138.95315  5:36
-  85%  0.67 0.30 0.00 0.26 0.33 0.1478   0.0008   1663.18616  -3138.94772  5:57
-  90%  0.67 0.30 0.00 0.26 0.33 0.1479   0.0008   1683.64890  -3138.99592  6:18
-  95%  0.67 0.30 0.00 0.26 0.33 0.1484   0.0008   1659.90279  -3138.99601  6:40
- 100%  0.67 0.30 0.00 0.26 0.33 0.1480   0.0008   1639.57722  -3139.00065  7:02
-
-7:02 spent in MCMC
-
 Species in order:
    1. K
    2. C
    3. L
    4. H
+
 (A) Best trees in the sample (15 distinct trees in all)
-    22153  0.22153  0.22153 (((C, K), L), H);
-    10913  0.10913  0.33066 ((C, K), (H, L));
-     9384  0.09384  0.42450 ((C, (H, L)), K);
-     8631  0.08631  0.51080 (((C, L), K), H);
-     8044  0.08044  0.59124 (((C, K), H), L);
-     5638  0.05638  0.64762 (((C, H), L), K);
-     5579  0.05579  0.70341 (C, ((H, L), K));
-     5479  0.05479  0.75820 ((C, (K, L)), H);
-     5280  0.05280  0.81100 (((C, L), H), K);
-     4401  0.04401  0.85501 ((C, (H, K)), L);
-     3923  0.03923  0.89424 (C, ((H, K), L));
-     3691  0.03691  0.93115 (((C, H), K), L);
-     3474  0.03474  0.96589 ((C, L), (H, K));
-     1999  0.01999  0.98588 (C, (H, (K, L)));
-     1412  0.01412  1.00000 ((C, H), (K, L));
+    34502  0.34502  0.34502 (((C, K), L), H);
+    18432  0.18432  0.52933 (((C, L), K), H);
+     8554  0.08554  0.61487 ((C, (K, L)), H);
+     8418  0.08418  0.69905 (((C, K), H), L);
+     6512  0.06512  0.76417 ((C, (H, K)), L);
+     4586  0.04586  0.81003 ((C, L), (H, K));
+     4088  0.04088  0.85091 (((C, L), H), K);
+     3946  0.03946  0.89037 (((C, H), K), L);
+     2913  0.02913  0.91950 (((C, H), L), K);
+     2477  0.02477  0.94427 ((C, K), (H, L));
+     1794  0.01794  0.96221 (C, ((H, K), L));
+     1736  0.01736  0.97957 ((C, (H, L)), K);
+      830  0.00830  0.98787 ((C, H), (K, L));
+      631  0.00631  0.99418 (C, ((H, L), K));
+      582  0.00582  1.00000 (C, (H, (K, L)));
 
 (B) Best splits in the sample of trees (10 splits in all)
- 41110 0.411096  1100
- 36263 0.362626  1110
- 25876 0.258757  0011
- 20302 0.203018  0111
- 17385 0.173848  0110
- 16136 0.161358  1101
- 11798 0.117979  1001
- 11501 0.115009  1011
- 10741 0.107409  0101
-  8890 0.088899  1010
+ 61488 0.614874  1110
+ 45397 0.453965  1100
+ 27106 0.271057  0110
+ 18876 0.188758  1101
+ 12892 0.128919  1001
+  9966 0.099659  1010
+  8737 0.087369  0111
+  7689 0.076889  0101
+  4844 0.048440  0011
+  3007 0.030070  1011
 
 (C) Majority-rule consensus tree
-(K, C, L, H);
+((K, C, L) #0.614874, H);
 
 (D) Best tree (or trees from the mastertree file) with support values
-(((C, K) #0.411096, L) #0.362626, H);   [P = 0.221528]
+(((C, K) #0.453965, L) #0.614874, H);   [P = 0.345017]
 ```
 
-To visualise the best or Majority-rule consensus tree you can copy and paste the tree it in a txt file and open it with seaview or Figtree.
+To visualise the best or majority-rule consensus tree, copy and paste it in a txt file. Then open it with [seaview](http://doua.prabi.fr/software/seaview) or [Figtree](http://tree.bio.ed.ac.uk/software/figtree/).
 
 
-Next, learn how to [estimate model parameters under the MSci model](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parameter-Estimation-under-the-MSCi)
+**To assess the reliability of the results we should repeat the analysis at least once.**
+
+## Next, learn how to [estimate model parameters under the MSci model](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parameter-Estimation-under-the-MSCi)
