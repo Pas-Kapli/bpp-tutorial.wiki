@@ -46,7 +46,7 @@ bpp --msci-create file.txt
 The extended newick representation of the network is:
 
 ```
-NEWICK
+((((Scer,Spar)A,Smik)B,(H[&phi=0.600000,tau-parent=no],Skud)D)C, (Sbay)H[&phi=0.400000,tau-parent=yes])R;
 ```
 
 And here is an illustration:
