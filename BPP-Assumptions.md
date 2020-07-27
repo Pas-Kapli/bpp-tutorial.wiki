@@ -21,3 +21,7 @@ Despite this assumption, protein-coding genes appear to be useable for BPP analy
 ### 5. All loci evolve clock-like
 
 Currently, BPP assumes a constant rate over time (the molecular clock). This a suitable assumption for analyzing closely related species with sequence divergences below ∼10%. However, **relaxed clock models are currently implemented in BPP**, so stay tuned and check for updates if your working with deeper phylogenies!
+
+
+
+## Next, learn how to format the input files for BPP [Imap and Seqfile](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Preparing-data-for-bpp)
