@@ -98,3 +98,5 @@ Assembling all the information in the control file (check previous pages for the
       sampfreq = 2
        nsample = 100000
 ```
+
+Next, [run BPP and checkout the output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-files-MSci)
