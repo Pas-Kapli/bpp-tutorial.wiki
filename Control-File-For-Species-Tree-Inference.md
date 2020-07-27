@@ -16,27 +16,18 @@ In the first line of the control file, we always provide the Seed, which is a ra
 ## Input/Output commands
 Next, we provide the name of the file containing the sequences, the Imap file, as well as the name for the output information and the posterior sample as follows.
 
-```
-  seed =  -1
-
-  seqfile = frogs.txt
-  Imapfile = frogs.Imap.txt
-  outfile = out.txt
-  mcmcfile = mcmc.txt
-
-```
-
 If all or some of the files are not in the current working directory we can provide complete paths before the file name.
 For example:
+
 ```
   seed =  -1
 
-  seqfile = ~/bpp_excercise/A01/frogs.txt
-  Imapfile = ~/bpp_excercise/A01/frogs.Imap.txt
-  outfile = ~/bpp_excercise/A01/out.txt
-  mcmcfile = ~/bpp_excercise/A01/mcmc.txt
-
+  seqfile = ../data/bpp_seqfile.txt
+  Imapfile = ../data/Imap.txt
+  outfile = out.txt
+  mcmcfile = mcmc.txt
 ```
+
 
 ## Analysis mode
 
@@ -44,10 +35,10 @@ To activate the species tree search with a fixed assignment of samples to specie
 ```
   seed =  -1
 
-  seqfile = ~/bpp_excercise/A01/frogs.txt
-  Imapfile = ~/bpp_excercise/A01/frogs.Imap.txt
-  outfile = ~/bpp_excercise/A01/out.txt
-  mcmcfile = ~/bpp_excercise/A01/mcmc.txt
+  seqfile = ../data/bpp_seqfile.txt
+  Imapfile = ../data/Imap.txt
+  outfile = out.txt
+  mcmcfile = mcmc.txt
   
   speciesdelimitation = 0
   speciestree = 1  0.4 0.2 0.1
@@ -64,13 +55,13 @@ In our example, we will use the second one:
 ```
   seed =  -1
 
-  seqfile = ~/bpp_excercise/A01/frogs.txt
-  Imapfile = ~/bpp_excercise/A01/frogs.Imap.txt
-  outfile = ~/bpp_excercise/A01/out.txt
-  mcmcfile = ~/bpp_excercise/A01/mcmc.txt
+  seqfile = ../data/bpp_seqfile.txt
+  Imapfile = ../data/Imap.txt
+  outfile = out.txt
+  mcmcfile = mcmc.txt
   
   speciesdelimitation = 0
-  speciestree = 1  0.4 0.2 0.1
+  speciestree = 1 0.4 0.2 0.1
   
   speciesmodelprior = 1
 ```
@@ -82,14 +73,15 @@ In the next set of parameters, we define:
 3. `usedata`: we set `usedata = 1` to use the sequence data, if `usedata = 0` the analysis runs under the prior. 
 4. `nloci`: we set this to `nloci = 4` if we want to use all loci for the particular example. If we set `nloci = 2` the analysis will take into account the first two loci.
 5. `cleandata`: this parameter takes two options, `cleandata=0` means that all alignment sites are taken into account, with `cleandata=1` the sites with gaps or degenerate characters are removed before the analysis. For the frog data this doesn't make a big difference as most of the sites are complete and unambiguous. 
+6. `model`: two model options are currently available in bpp JC69 and GTR, we will use JC69 for the example 
 
 ```
   seed =  -1
 
-  seqfile = ~/bpp_excercise/A01/frogs.txt
-  Imapfile = ~/bpp_excercise/A01/frogs.Imap.txt
-  outfile = ~/bpp_excercise/A01/out.txt
-  mcmcfile = ~/bpp_excercise/A01/mcmc.txt
+  seqfile = ../data/bpp_seqfile.txt
+  Imapfile = ../data/Imap.txt
+  outfile = out.txt
+  mcmcfile = mcmc.txt
   
   speciesdelimitation = 0
   speciestree = 1  0.4 0.2 0.1
@@ -103,6 +95,7 @@ In the next set of parameters, we define:
   usedata = 1 
   nloci = 4
   cleandata = 1
+  model = JC69
 ```
 
 ## Theta and Root-Tau priors
@@ -116,10 +109,10 @@ The root tauprior, expresses our prior belief for he divergence we expect from t
 ```
   seed =  -1
 
-  seqfile = ~/bpp_excercise/A01/frogs.txt
-  Imapfile = ~/bpp_excercise/A01/frogs.Imap.txt
-  outfile = ~/bpp_excercise/A01/out.txt
-  mcmcfile = ~/bpp_excercise/A01/mcmc.txt
+  seqfile = ../data/bpp_seqfile.txt
+  Imapfile = ../data/Imap.txt
+  outfile = out.txt
+  mcmcfile = mcmc.txt
   
   speciesdelimitation = 0
   speciestree = 1  0.4 0.2 0.1
@@ -133,6 +126,7 @@ The root tauprior, expresses our prior belief for he divergence we expect from t
   usedata = 1 
   nloci = 4
   cleandata = 1
+  model = JC69
 
   thetaprior = 3 0.002   # invgamma(a, b) for theta
   tauprior = 3 0.004    # invgamma(a, b) for root tau & Dirichlet(a) for other tau's
@@ -141,13 +135,25 @@ The root tauprior, expresses our prior belief for he divergence we expect from t
 
 ## MCMC samping parameters
 
+Here we specify how many MCMC steps we want to perform. 
+
+1. `nsample` specifies how many MCMC steps are written in the "mcmc.txt" file
+
+2. `sampfreq` is the frequency with which we write in the "mcmc.txt" file
+
+3. `burnin` is the initial MCMC samples that are not taken into account. 
+
+The total number of MCMC iterations performed in this example are 208000 (i.e., burnin + samplefreq*nsample)
+
+There is no rule of how long a run should be, however, after running 
+
 ```
   seed =  -1
 
-  seqfile = ~/bpp_excercise/A01/frogs.txt
-  Imapfile = ~/bpp_excercise/A01/frogs.Imap.txt
-  outfile = ~/bpp_excercise/A01/out.txt
-  mcmcfile = ~/bpp_excercise/A01/mcmc.txt
+  seqfile = ../data/bpp_seqfile.txt
+  Imapfile = ../data/Imap.txt
+  outfile = out.txt
+  mcmcfile = mcmc.txt
   
   speciesdelimitation = 0
   speciestree = 1  0.4 0.2 0.1
@@ -161,6 +167,7 @@ The root tauprior, expresses our prior belief for he divergence we expect from t
   usedata = 1 
   nloci = 4
   cleandata = 1
+  model = JC69
 
   thetaprior = 3 0.002   # invgamma(a, b) for theta
   tauprior = 3 0.004    # invgamma(a, b) for root tau & Dirichlet(a) for other tau's
@@ -172,4 +179,4 @@ The root tauprior, expresses our prior belief for he divergence we expect from t
 ```
 Download the [A01_frogs.ctl]()
 
-Next, [run the analysis and check the output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
+## Next, [run the analysis and check the output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
