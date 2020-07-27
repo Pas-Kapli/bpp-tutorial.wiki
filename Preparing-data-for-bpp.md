@@ -16,7 +16,7 @@ SampleName10 SpeciesName
 ```
 *The spaces between the `SampleName` and the `SpeciesName` can be space(s) or tab(s) or a mixture of the two characters. 
 
-Download the Imap file for the Brown Frogs [Imap_frogs.txt.]()
+Download the Imap file for the Brown Frogs [Imap.txt.](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/Imap.txt?token=ACIO6452RZHKT5ADDWJX2PS7FCQKG)
 
 
 ## Sequence file
@@ -65,7 +65,7 @@ Preparing the sequence file will need a manual approach which might be a challen
 
 In a folder containing the desired phylip alignments, we run the following for loop. This adds all alignments in a single file with two spaces between each alignment. 
 
-Download a zip folder containing the [four alignment files]()
+Download a zip folder containing the [four alignment files](https://github.com/Pas-Kapli/bpp-tutorial/raw/master/A01_Frogs/data/individual_loci.zip)
 
 ```
 for i in *phy; do cat ${i}; printf '\n%.0s' {1..2}; done > bpp_sequence_file.phy
@@ -78,8 +78,8 @@ To rename a single species the command would look like this:
 sed -i "s/^SampleName /SpeciesName^SampleName/g" bpp_sequence_file.phy
 ```
 
-Download a bash script with the `sed` commands for the frog data [create_frog_seqfile.sh]()
+Download a bash script with the `sed` commands for the frog data [rename_frog_seqfile.sh](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/individual_loci/rename_frog_seqfile.sh?token=ACIO645ZPKCWUJQR3LETU727FCQZW)
 
-If for any reason you haven't managed to create it here is the fomatted [Seqfile]() for BPP
+If for any reason you haven't managed to create it here is the formatted [Seqfile](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/bpp_seqfile.txt?token=ACIO64ZJ5VY3B4T73R2V4IC7FCQ6K) for BPP
 
 ## Next, learn how to format the control file for [Species Tree inference](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-For-Species-Tree-Inference)
