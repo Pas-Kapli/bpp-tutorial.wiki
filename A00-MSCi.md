@@ -1,37 +1,65 @@
 The control file for the parameter estimation under the MSC or MSCi (A00) is similar to the previous exercise. It differs in three main points: Analysis mode, species&tree, and for the MSCi model the addition of the phiprior. 
 
-1. Analysis mode
+The Imap and the sequence files are prepared in exactly the same way as we described [before](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Preparing-data-for-bpp)
 
-For the 
+## 1. Analysis mode
+
+For this analysis we want both the species tree and the assignment of samples to species to be fixed. 
+
+To achieve that we use the following two lines in the control file:
+
+```
+   speciesdelimitation = 0
+   speciestree = 0
+
+```
+
+## 2. species&tree
+
+For this section, we would need to provide the species relationships. Under an introgression hypothesis, the species relationships are not described by a binary tree but by a network. The representation of a network in newick format can easily get complicated. 
+
+To make this somehow easier we can create the newick tree using bpp itself under the `--msci-create` flag. 
+
+```
 
 
+```
+
+
+## 3. phiprior 
+
+```
+```
+
+## Final control file
+
+Adding the lines mentioned above and with a similar setting for the "Input/Output" and "MCMC sampling parameters" as discussed for the [species tree inference](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-For-Species-Tree-Inference), the control file should like the following:
 
 ```
   seed =  -1
 
-  seqfile = frogs.txt
-  Imapfile = ~/bpp_excercise/A01/frogs.Imap.txt
-  outfile = ~/bpp_excercise/A01/out.txt
-  mcmcfile = ~/bpp_excercise/A01/mcmc.txt
-  
+  seqfile = loci_realign.txt
+  Imapfile = Imap.txt
+  outfile = out.txt
+  mcmcfile = mcmc.txt
+
   speciesdelimitation = 0
-  speciestree = 1  0.4 0.2 0.1
-  
-  speciesmodelprior = 1
+  speciestree = 0
 
-  species&tree = 4  K  C  L  H
-                    9  7 14  2
-                 ((K, C), (L, H));
-  phase =   1  1  1  1
-  usedata = 1 
-  nloci = 4
-  cleandata = 1
+  species&tree = 6  G  C  R  L  A  Q
+                    2  2  2  2  2  2
+        ((R, (Q)h[&phi=0.3,&tau-parent=no]) g, (f[&tau-parent=yes,&phi=0.3], (((((G, C)b)f[&tau-parent=no], A)e, h[&tau-parent=yes])d, L)c)a)o;
 
-  thetaprior = 3 0.002   # invgamma(a, b) for theta
-  tauprior = 3 0.004    # invgamma(a, b) for root tau & Dirichlet(a) for other tau's
+  usedata = 1
+  nloci = 10
+  cleandata = 1    * remove sites with ambiguity data (1:yes, 0:no)?
 
-  print = 1 0 0 0
-  burnin = 8000
+  thetaprior = 3 0.04 e  # Inv-gamma(a, b) for theta (integrated out by default; add E to also sample theta)
+  tauprior = 3 0.2     # Inv-gamma(a, b) for root tau
+  phiprior = 1 1  # Beta(a, b) for root tau & Dirichlet(a) for other tau's
+
+  print = 1 0 0 0   * MCMC samples, locusrate, heredityscalars, Genetrees
+  burnin = 16000
   sampfreq = 2
-  nsample = 100000
+  nsample = 500000
 ```
