@@ -49,10 +49,9 @@ The extended newick representation of the network is:
 NEWICK
 ```
 
-And here is an illustration:
+And here is an illustration(NOTE:REPLACE WITH FIGURE WITHOUT THE PHI):
 
 ![yeast species network](https://raw.githubusercontent.com/xflouris/assets/master/bpp/yeast/yeast-5.png)
-
 
 
 ## 3. phiprior 
