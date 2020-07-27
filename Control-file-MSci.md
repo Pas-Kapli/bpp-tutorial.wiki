@@ -26,14 +26,14 @@ In the yeast example, we would do that as follows:
 ```
 tree ((((Scer,Spar),Smik),Skud),Sbay);
 
-# define labels on the internal nodes of the tree
+# define labels on the internal nodes of the tree 
 define A as Scer,Spar
 define B as Scer,Smik
 define C as Scer,Skud
 define R as Scer,Sbay
 
-# define an introgression event from Skud to Sbay
-hybridization Skud Sbay, ?????
+# define a hybridization event on edge C-X, coming from edge W-R, and label it as H (the node on C-X) and Y (the node on W-R). Both get a tau parameter (first yes corresponds to H-X), and phi=0.4 (corresponds to H-X)
+hybridization Sbay R, Skud C as H D tau=yes,no phi=0.4
 ```
 A txt version of the file above is here [file]()
 
@@ -49,9 +49,10 @@ The extended newick representation of the network is:
 NEWICK
 ```
 
-And here is an illustration(NOTE:REPLACE WITH FIGURE WITHOUT THE PHI):
+And here is an illustration:
 
 ![yeast species network](https://raw.githubusercontent.com/xflouris/assets/master/bpp/yeast/yeast-5.png)
+
 
 
 ## 3. phiprior 
