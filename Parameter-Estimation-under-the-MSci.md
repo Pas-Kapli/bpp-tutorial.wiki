@@ -16,4 +16,8 @@ Currently, understanding of the relationships of the five species:
 
 ![yeast species network](https://raw.githubusercontent.com/xflouris/assets/master/bpp/yeast/yeast-5.png)
 
-### For this exercise create a folder named "A00_YEAST" and then go [here](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-file-MSCi/_edit) for the preparation of the control file :) 
+**Prepare for the exercise:**
+1.  Create a folder named `A00_Yeast` and in that folder create the folders `data` `run1` `run2`.
+2.  Dowload the corresponding [Imap.txt]() and [bpp_seqfile.txt]() and store them in the `data` directory
+
+## Next, we learn how to [prepare the control file for MSci parameter estimation analysis](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-file-MSCi/_edit)
