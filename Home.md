@@ -19,3 +19,5 @@ Welcome to the bpp-tutorial wiki!
 ### [Control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-file-MSci)
 
 ### [Output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-files-MSci)
+
+### [Parallelization and Checkpointing](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parallelization-and-Checkpointing)
