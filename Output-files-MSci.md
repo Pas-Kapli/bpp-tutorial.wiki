@@ -66,3 +66,5 @@ Illustration of the yeast phylogeny based on these results.
 
 
 To verify the reliability of the results it would be necessary to repeat the analysis at least one more time. 
+
+Next, learn how to [run the analysis faster check by using parallel computations](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parallelization-and-Checkpointing)
