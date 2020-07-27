@@ -55,13 +55,10 @@ To activate the species tree search with a fixed assignment of samples to specie
 
 ## Species Tree Prior
 
-For the `speciesmodelprior` we have four options 
+For the `speciesmodelprior` we have two options 
 
-1. `speciesmodelprior = 0`: 
-2. `speciesmodelprior = 1`: 
-3. `speciesmodelprior = 3`:
-4. `speciesmodelprior = 4`:
-
+1. `speciesmodelprior = 0`: Equal probabilities for labeled histories
+2. `speciesmodelprior = 1`: Equal probabilities for rooted trees
 
 In our example, we will use the second one: 
 ```
@@ -83,8 +80,8 @@ In the next set of parameters, we define:
 1. `species&tree`: the number of species followed by their names, in the following line the number of samples per species and in the following a rooted binary tree with the species defined above. This tree serves as the starting point for the tree search.
 2. `phase`: this parameter has two options `phase = 0` which means the sequences are phased and `phase = 1` when they are not. The parameter is defined per species. In the frogs' example, all sequences for all four species are unphased.
 3. `usedata`: we set `usedata = 1` to use the sequence data, if `usedata = 0` the analysis runs under the prior. 
-4. `nloci`: we set this to `nloci = number of alignments in the seqfile` when we want to use the entire alignment (in this example four). For the frog data if we set `nloci = 2` the analysis will take into account the first two loci.
-5. `cleandata`: this parameter takes two options, `cleandata=0` means that all alignment sites are taken into account, with `cleandata=1` the sites with gaps or degenerate characters are removed before the analysis. 
+4. `nloci`: we set this to `nloci = 4` if we want to use all loci for the particular example. If we set `nloci = 2` the analysis will take into account the first two loci.
+5. `cleandata`: this parameter takes two options, `cleandata=0` means that all alignment sites are taken into account, with `cleandata=1` the sites with gaps or degenerate characters are removed before the analysis. For the frog data this doesn't make a big difference as most of the sites are complete and unambiguous. 
 
 ```
   seed =  -1
