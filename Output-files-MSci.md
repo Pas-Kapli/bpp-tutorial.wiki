@@ -10,7 +10,7 @@ $ ~/GIT/bpp/src/bpp --cfile A00.bpp.ctl
 ### 1. Posterior sample of parameters.
 In this analysis, the species relationships are fixed therefore the posterior samples stored in the "mcmc.txt" file contain only the theta, tau and phi parameters for the yeast phylogeny.
 
-The file would look like this:
+Below is how the first few lines of the file would look like:
 
 ```
 Gen	theta_6R	theta_7ScerSparSmikSkudH	theta_8ScerSparSmik	theta_9ScerSpar	theta_10SkudH	theta_12H	tau_6R	tau_7ScerSparSmikSkudH	tau_8ScerSparSmik	tau_9ScerSpar	tau_10SkudH	tau_11H	phi_H	lnL
@@ -39,11 +39,30 @@ Performance traits and current estimates of some parameters are printed that can
 
 #### At the end of the MCMC sampling 
 
-1. the program prints the frequency of the posterior trees and of individual splits
-2. XXX 
+A summary of the posterior sample of the estimated parameters is provided at the end of the output.txt
 
+The most information is the mean and the standard deviation for each of the sampled parameters.
+
+The ESS values help us assess whether the analysis suffers from mixing problems. The larger this number is for each of the parameters the more efficient the MCMC sampling has been (i.e., covering a wider range of possible parameter combinations). 
 
 ```
-
+          theta_6R	theta_7ScerSparSmikSkudH	theta_8ScerSparSmik	theta_9ScerSpar	theta_10SkudH	theta_12H	tau_6R	tau_7ScerSparSmikSkudH	tau_8ScerSparSmik	tau_9ScerSpar	tau_10SkudHtau_11H	phi_H	lnL
+mean      0.016178  0.027775  0.016586  0.009514  0.012808  0.019760  0.093621  0.079485  0.061194  0.037562  0.066829  0.066829  0.702229  -393525.155774
+median    0.015954  0.027205  0.016384  0.009434  0.012182  0.014921  0.093600  0.079501  0.061206  0.037574  0.066875  0.066875  0.702840  -393524.861000
+S.D       0.003376  0.005204  0.002678  0.001536  0.004277  0.016976  0.002623  0.001064  0.001012  0.000735  0.001447  0.001447  0.070794  20.227433
+min       0.006086  0.012810  0.008344  0.004692  0.003685  0.002423  0.083829  0.074198  0.056691  0.034281  0.058947  0.058947  0.412436  -393618.111000
+max       0.035481  0.088762  0.034362  0.018362  0.054870  0.226422  0.104239  0.083643  0.065247  0.040906  0.072465  0.072465  0.970690  -393437.030000
+2.5%      0.010273  0.019276  0.011940  0.006766  0.006305  0.005506  0.088514  0.077361  0.059176  0.036093  0.063858  0.063858  0.563153  -393565.657000
+97.5%     0.023403  0.039479  0.022413  0.012813  0.022851  0.064577  0.098814  0.081509  0.063143  0.038967  0.069541  0.069541  0.839292  -393486.580000
+2.5%HPD   0.010009  0.018265  0.011639  0.006654  0.005632  0.003491  0.088501  0.077378  0.059211  0.036096  0.063996  0.063996  0.569322  -393564.826000
+97.5%HPD  0.023008  0.038019  0.021963  0.012639  0.021374  0.048704  0.098791  0.081523  0.063174  0.038970  0.069653  0.069653  0.844735  -393485.781000
+ESS*      1783.034840  6999.716293  10384.153384  5180.384863  1993.277323  907.792311  804.015433  4394.757837  6951.426682  5941.079773  5515.723561  5515.723561  1541.977086  5759.795824
+Eff*      0.017830  0.069997  0.103842  0.051804  0.019933  0.009078  0.008040  0.043948  0.069514  0.059411  0.055157  0.055157  0.015420  0.057598
 ```
 
+Illustration of the yeast phylogeny based on these results. 
+
+!!! USE figure from paper
+
+
+To verify the reliability of the results it would be necessary to repeat the analysis at least one more time. 
