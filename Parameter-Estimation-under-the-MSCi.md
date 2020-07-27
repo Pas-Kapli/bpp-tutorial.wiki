@@ -16,3 +16,4 @@ Currently, understanding of the relationships of the five species:
 
 ![yeast species network](https://raw.githubusercontent.com/xflouris/assets/master/bpp/yeast/yeast-5.png)
 
+### For this exercise create a folder named "A00_YEAST" and then go [here](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-file-MSCi/_edit) for the preparation of the control file :) 
