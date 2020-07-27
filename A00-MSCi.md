@@ -18,12 +18,31 @@ To achieve that we use the following two lines in the control file:
 
 For this section, we would need to provide the species relationships. Under an introgression hypothesis, the species relationships are not described by a binary tree but by a network. The representation of a network in newick format can easily get complicated. 
 
-To make this somehow easier we can create the newick tree using bpp itself under the `--msci-create` flag. 
+We can create the newick tree using bpp itself under the `--msci-create` flag and a description of the network in a text file. 
+
+In the yeast example, we want the network to look like the following:
+
 
 ```
+tree ((((Scer,Spar),Smik),Skud),Sbay);
 
+# define labels on the internal nodes of the tree
+define A as Scer,Spar
+define B as Scer,Smik
+define C as Scer,Skud
+define R as Scer,Sbay
+
+# define an introgression event from Skud to Sbay
+hybridization Skud Sbay, ?????
+```
+!!!!!!!!!*here is the network_infor.txt[file] link
+
+To create the network in newick under this description we execute:
 
 ```
+bpp --msci-create msci.txt
+```
+
 
 
 ## 3. phiprior 
