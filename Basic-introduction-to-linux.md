@@ -1,15 +1,7 @@
-## Introduction
-
-Many of the species delimitation tools and auxiliary tools (alignment, phylogenetic inference) are available in easy to use web-services. However, the standalone versions of the software used in a Unix environment allow us: 
-
-1. Exploit the full spectrum of software options
-2. Handle large files 
-3. Perform the analyses more efficiently
-
 ## Tutorial
 
 This tutorial covers basic Unix commands that are sufficient for running species delimitation methods 
-from the command line.
+from the command line. A more detailed introduction written by Tim Massingham is available [here](http://abacus.gene.ucl.ac.uk/software/CommandLine.Unix.pdf)
 
 Open a UNIX terminal window, click on the "Terminal" icon. A terminal window will appear with a "$" prompt, waiting for you to start entering commands:
 
