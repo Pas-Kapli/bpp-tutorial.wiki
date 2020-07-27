@@ -1,4 +1,6 @@
-## [Basic Linux Introduction](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Basic-introduction-to-linux)
+**This tutorial is based on the BPP manual and the two publications [Flouri et al., 2018](https://academic.oup.com/mbe/article/35/10/2585/5057515) and [Flouri et al., 2020](https://academic.oup.com/mbe/article/35/10/2585/5057515)**
+
+### [Basic Linux Introduction](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Basic-introduction-to-linux)
 
 ## [BPP assumptions](https://github.com/Pas-Kapli/bpp-tutorial/wiki/BPP-Assumptions)
 
