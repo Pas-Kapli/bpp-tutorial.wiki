@@ -16,6 +16,6 @@ Welcome to the bpp-tutorial wiki!
 
 ### [Baground information](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parameter-Estimation-under-the-MSCi)
 
-### [Control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/A00-MSCi)
+### [Control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-file-MSci)
 
-### [Output files]()
+### [Output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-files-MSci)
