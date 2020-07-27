@@ -8,7 +8,7 @@ Here, we focus on a subset of the available parameters that are relevant to spec
 
 3. The control file is read line by line starting from the first on and until the end. If the same parameter is given twice with different options each time, the second one overwrites the first one.
 
-## In the following sections, we will gradually build the control file for the species tree inference.
+## In the following sections, we will gradually build the control file.
 
 ## Seed
 In the first line of the control file, we always provide the Seed, which is a random number for initializing the MCMC sampling. Using the same seed in different runs allows us to repeat the analysis in the same exact way. We can either provide a number of our choice or use `seed = -1` to pick a random number.
@@ -108,7 +108,13 @@ In the next set of parameters, we define:
   cleandata = 1
 ```
 
-## Theta and Tau priors
+## Theta and Root-Tau priors
+
+Theta is an estimate of the population size measured in expected number of mutations per site. We assign a single prior following the [Inverse Gamma distribution (IG)](https://en.wikipedia.org/wiki/Inverse-gamma_distribution) for both the extant and the ancestral taxa. We select a distribution such that the mean roughly corresponds to what we assume to be mean divergence within a population. If we have little prior information we choose a diffused distribution by setting the a to 3. For the frog data we assign `thetaprior = 3 0.002`.
+
+In the species Tree inference, we are not usually interested in the estimate of theta, therefore, by setting "thetaprior = 3 0.002" we can integrate out analytically the theta parameters and we will not get a posterior estimate for them. As we will see in the second part of the exercise ([A00 under MSci](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-file-MSci)), we can also estimate the theta parameters.
+
+The root tauprior, expresses our prior belief for he divergence we expect from the tips to the root of the phylogeny. Similar to the theta parameter it is also measured in expected number of mutations per site and it is modeled according to an inverse gamma distribution. For the frog data we assign `tauprior = 3 0.004` which means we roughly expect the genomic diverge from the root to the tips to be around 0.2%. 
 
 ```
   seed =  -1
@@ -167,5 +173,6 @@ In the next set of parameters, we define:
   sampfreq = 2
   nsample = 100000
 ```
+Download the [A01_frogs.ctl]()
 
-
+Next, [run the analysis and check the output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
