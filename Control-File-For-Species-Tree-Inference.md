@@ -177,6 +177,6 @@ There is no rule of how long a run should be, however, after running
   sampfreq = 2
   nsample = 100000
 ```
-Download the [A01_frogs.ctl]()
+Download the [control file here](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/run1/A01.bpp.ctl?token=ACIO64YYJM7L2A3DT7UFSAC7FCRQY)
 
 ## Next, [run the analysis and check the output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
