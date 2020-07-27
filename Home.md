@@ -14,6 +14,6 @@ Welcome to the bpp-tutorial wiki!
 
 ## Parameter Estimation under the MSCi
 
-### [Control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-Species-Tree-Inference)
+### [Control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/A00-MSCi)
 
-### [Output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
+### [Output files]()
