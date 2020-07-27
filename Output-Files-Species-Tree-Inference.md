@@ -131,3 +131,7 @@ Species in order:
 (((C, K) #0.411096, L) #0.362626, H);   [P = 0.221528]
 ```
 
+To visualise the best or Majority-rule consensus tree you can copy and paste the tree it in a txt file and open it with seaview or Figtree.
+
+
+Next, learn how to [estimate model parameters under the MSci model](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parameter-Estimation-under-the-MSCi)
