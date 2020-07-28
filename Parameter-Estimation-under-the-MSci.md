@@ -14,7 +14,7 @@ Phylogenetic studies on these taxa ([Rokas et al., 2003](https://www.nature.com/
 
 Currently, understanding of the relationships of the five species:
 
-![yeast species network](https://raw.githubusercontent.com/xflouris/assets/master/bpp/yeast/yeast-5.png)
+![yeast species network](https://github.com/Pas-Kapli/bpp-tutorial/raw/master/aux/yeast_tree1.png)
 
 **Prepare for the exercise:**
 
