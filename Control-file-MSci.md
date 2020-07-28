@@ -14,23 +14,26 @@ To achieve that we use the following two lines in the control file:
 
 ## 2. species&tree
 
-For this section, we would need to provide the species relationships. Under an introgression hypothesis, the species relationships are not described by a binary tree but by a network. The representation of a network in newick format can easily get complicated. 
+For this section, we would need to provide the species relationships. Under an introgression hypothesis, the species relationships are not described by a purely binary tree since horizontal relationships among lineages are also allowed. The representation of these relationships in newick format can easily get complicated. 
 
-We can create the newick tree using bpp itself under the `--msci-create` flag and a description of the network in a text file. 
+We can create the newick tree using bpp itself under the `--msci-create` flag and a description of the relationships in a text file. 
 
 In the yeast example, we would do that as follows:
-
 
 ```
 tree ((((Scer,Spar),Smik),Skud),Sbay);
 
-# define labels on the internal nodes of the tree 
+# define labels on the ancestral nodes of the tree. 
+# We define each internal node by providing two tips for which this node is their MRCA. 
 define A as Scer,Spar
 define B as Scer,Smik
 define C as Scer,Skud
 define R as Scer,Sbay
 
-# define a hybridization event
+# Define a hybridization event. 
+# Here we define that there is a horizontal relationship from the branch "Skud C" to the "Sbay R".
+# We name H the node at the receiving lineage(Sbay R) and D the node at the source lineage (Skud C).
+# Next, by defining "tau=yes,no" which means that H and D have the same tau, that of H. 
 hybridization Sbay R, Skud C as H D tau=yes,no phi=0.4
 ```
 
@@ -47,10 +50,17 @@ The extended newick representation of the network is:
 ```
 ((((Scer,Spar)A,Smik)B,(H[&phi=0.600000,tau-parent=no],Skud)D)C, (Sbay)H[&phi=0.400000,tau-parent=yes])R;
 ```
+The annotations in the square brackets **[...]** are used to define the characteristics of the hybridization events. 
+Each annotation is relative to the corresponding parent of the node defined on. Here, the first annotation
+(reading from left to right) is defined on inner node **H** and relates to the parent node **D**. 
+The attribute `tau-parent=no` dictates that parent node **D** will not have its own tau parameter, but instead, share the same tau
+with node **H**.
 
-And here is the illustration:
+Here, is the illustration:
 
 ![yeast species network](https://github.com/Pas-Kapli/bpp-tutorial/raw/master/aux/yeast_tree2.png)
+
+For further information about the extended newick notation check [here](https://github.com/bpp/bpp/tree/master/data/yeast) and [here](https://github.com/bpp/bpp/tree/master/data/anopheles).
 
 We copy the newick tree in the `species&tree` parameter and fill in the rest of the information:
 ```
