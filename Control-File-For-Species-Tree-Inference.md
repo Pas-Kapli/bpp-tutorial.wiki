@@ -43,7 +43,7 @@ To activate the species tree search with a fixed assignment of samples to specie
   mcmcfile = mcmc.txt
   
   speciesdelimitation = 0
-  speciestree = 1  0.4 0.2 0.1
+  speciestree = 1
 ```
 
 ## Species Tree Prior
@@ -63,7 +63,7 @@ In our example, we will use the second one:
   mcmcfile = mcmc.txt
   
   speciesdelimitation = 0
-  speciestree = 1 0.4 0.2 0.1
+  speciestree = 1
   
   speciesmodelprior = 1
 ```
@@ -117,7 +117,7 @@ The root tauprior, expresses our prior belief for he divergence we expect from t
   mcmcfile = mcmc.txt
   
   speciesdelimitation = 0
-  speciestree = 1  0.4 0.2 0.1
+  speciestree = 1
   
   speciesmodelprior = 1
 
