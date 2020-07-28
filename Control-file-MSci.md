@@ -66,7 +66,7 @@ We copy the newick tree in the `species&tree` parameter and fill in the rest of 
 ```
   species&tree = 5 Scer Spar Smik Skud Sbay
                    1    1    1    1    1
-                   ((((Scer,Spar)A,Smik)B,(H[&phi=0.600000,tau-parent=no],Skud)D)C, (Sbay)H[&phi=0.400000,tau-parent=yes])R;
+       ((((Scer,Spar)A,Smik)B,(H[&phi=0.600000,tau-parent=no],Skud)D)C, (Sbay)H[&phi=0.400000,tau-parent=yes])R;
 ```
 
 ## 3. phiprior 
