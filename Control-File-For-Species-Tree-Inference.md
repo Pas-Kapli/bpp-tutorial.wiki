@@ -8,12 +8,14 @@ Here, we focus on a subset of the available parameters that are relevant to spec
 
 3. The control file is read line by line starting from the first on and until the end. If the same parameter is given twice with different options each time, the second one overwrites the first one.
 
-## In the following sections, we will gradually build the control file.
+## Customizing the control file for our analysis
+
+For the purposes of the demo we will gradually build the control file for species tree inference. However, the safest strategy when setting up an analysis is to start from an existing one and customize it to our data. Example control files for all types of analysis are provided with the BPP software download in the folder "data".
 
 ## Seed
 In the first line of the control file, we always provide the Seed, which is a random number for initializing the MCMC sampling. Using the same seed in different runs allows us to repeat the analysis in the same exact way. We can either provide a number of our choice or use `seed = -1` to pick a random number.
 
-## Input/Output commands
+## Input/Output file names
 Next, we provide the name of the file containing the sequences, the Imap file, as well as the name for the output information and the posterior sample as follows.
 
 If all or some of the files are not in the current working directory we can provide complete paths before the file name.
@@ -133,7 +135,7 @@ The root tauprior, expresses our prior belief for he divergence we expect from t
 ```
 
 
-## MCMC samping parameters
+## MCMC sampling parameters
 
 Here we specify how many MCMC steps we want to perform. 
 
@@ -141,7 +143,7 @@ Here we specify how many MCMC steps we want to perform.
 
 2. `sampfreq` is the frequency with which we write in the "mcmc.txt" file
 
-3. `burnin` is the initial MCMC samples that are not taken into account. 
+3. `burnin` is the initial MCMC samples before sampling takes place. 
 
 The total number of MCMC iterations performed in this example are 208000 (i.e., burnin + samplefreq*nsample)
 
