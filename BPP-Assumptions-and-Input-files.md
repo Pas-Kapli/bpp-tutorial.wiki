@@ -8,15 +8,15 @@ To ensure this assumption is met a good strategy is to target short (e.g., 500 t
 
 The different loci should be physically distant from one another in the genome. This ensures that recombination between them is common allowing the loci to have approximately independent histories.
 
-### 3. For the MSC model without introgression, we assume there is no migration (gene flow) between species
-
-If there is evidence for substantial gene flow among the species it is more proper to analyse the data under the MSci model.
-
-### 4. All loci are characterized by neutral evolution
+### 3. All loci are characterized by neutral evolution
 
 Loci should be evolving neutrally, implying that their gene trees are not affected to a significant extent by natural selection
 
 Despite this assumption, protein-coding genes appear to be useable for BPP analysis even if they show obvious evidence of purifying selection. Most proteins perform similar functions in closely related species and the main effect of purifying selection on nonsynonymous mutations is a reduction of the neutral mutation rate for the locus. Studies comparing species trees inferred using exons and using introns or noncoding DNA gave highly consistent results between the two kinds of data [Shi and Yang, 2018](https://academic.oup.com/mbe/article/35/1/159/4566099). Nevertheless, it is prudent to analyze non-coding and coding regions of the genome as separate data sets.
+
+### 4. For the MSC model without introgression, we assume there is no migration (gene flow) between species
+
+If there is evidence for substantial gene flow among the species it is more proper to analyse the data under the MSci model.
 
 ### 5. All loci evolve clock-like
 
