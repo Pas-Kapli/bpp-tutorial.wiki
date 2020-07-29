@@ -1,4 +1,4 @@
-The major assumptions of Bpp are the following 
+## The major assumptions of Bpp are the following 
 
 ### 1. There is no recombination within a locus.
 
@@ -23,5 +23,14 @@ Despite this assumption, protein-coding genes appear to be useable for BPP analy
 Currently, BPP assumes a constant rate over time (the molecular clock). This a suitable assumption for analyzing closely related species with sequence divergences below ∼10%. However, **relaxed clock models are currently implemented in BPP**, so stay tuned and check for updates if your working with deeper phylogenies!
 
 
+## Input files:
 
-## Next, learn how to format the input files for BPP [Imap and Seqfile](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Preparing-data-for-bpp)
+For all BPP analyses there are three necessary input files:
+
+1. The **Imap file** that contains the information about the assignment of the samples to species
+
+2. The **Sequence file** that contains the sequences
+
+3. The **Control file** that contains all the parameters for the analysis and the paths to input and output files. 
+
+## Next, [The brown frogs dataset](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Background-Information-Frogs)
