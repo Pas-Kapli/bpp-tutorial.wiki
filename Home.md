@@ -8,6 +8,8 @@
 
 ## Species Tree inference for the Brown Frogs
 
+### [Background Information](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Background-Information-Frogs)
+
 ### [Control file](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-For-Species-Tree-Inference)
 
 ### [Output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
