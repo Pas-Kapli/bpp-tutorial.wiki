@@ -86,7 +86,7 @@ In the next set of parameters, we define:
   mcmcfile = mcmc.txt
   
   speciesdelimitation = 0
-  speciestree = 1  0.4 0.2 0.1
+  speciestree = 1
   
   speciesmodelprior = 1
 
@@ -158,7 +158,7 @@ There is no rule of how long a run should be, however, after running
   mcmcfile = mcmc.txt
   
   speciesdelimitation = 0
-  speciestree = 1  0.4 0.2 0.1
+  speciestree = 1
   
   speciesmodelprior = 1
 
