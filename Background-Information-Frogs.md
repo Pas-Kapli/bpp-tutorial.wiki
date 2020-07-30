@@ -1,6 +1,6 @@
 In this first exercise, we will infer the relationships of five frog species of the genus *Rana* distributed in East Asia.
 
-| Species name (acronym)    | Number of Samples 
+| Species name (symbol)    | Number of Samples 
 | ------------------------- | ----------------- |
 | *R. huanrensis* (**H**)   |             2     |
 | *R. chensinensis* (**C**) |             7     |
