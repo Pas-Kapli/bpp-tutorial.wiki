@@ -171,13 +171,13 @@ There is no rule of how long a run should be, however, after running
   usedata = 1
   model = JC69
 
-  thetaprior = 3 0.002   # invgamma(a, b) for theta
+  thetaprior = 3 0.002   # invgamma(a, b) for theta. Does not estimate theta
   tauprior = 3 0.004    # invgamma(a, b) for root tau & Dirichlet(a) for other tau's
 
   print = 1 0 0 0
   burnin = 8000
   sampfreq = 2
-  nsample = 100000
+  nsample = 10000
 ```
 Download the [control file here](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/run1/A01.bpp.ctl?token=ACIO64YYJM7L2A3DT7UFSAC7FCRQY)
 
