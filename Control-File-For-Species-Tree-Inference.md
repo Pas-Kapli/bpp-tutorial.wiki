@@ -130,7 +130,7 @@ The root tauprior, expresses our prior belief for he divergence we expect from t
   usedata = 1
   model = JC69
 
-  thetaprior = 3 0.002   # invgamma(a, b) for theta
+  !thetaprior = 3 0.002   # invgamma(a, b) for theta
   tauprior = 3 0.004    # invgamma(a, b) for root tau & Dirichlet(a) for other tau's
 ```
 
@@ -171,7 +171,7 @@ There is no rule of how long a run should be, however, after running
   usedata = 1
   model = JC69
 
-  thetaprior = 3 0.002   # invgamma(a, b) for theta. Does not estimate theta
+  thetaprior = 3 0.002   # invgamma(a, b) for theta
   tauprior = 3 0.004    # invgamma(a, b) for root tau & Dirichlet(a) for other tau's
 
   print = 1 0 0 0
