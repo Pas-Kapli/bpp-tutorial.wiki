@@ -2,7 +2,7 @@
 
 ### [Basic Linux Introduction](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Basic-introduction-to-linux)
 
-## [BPP assumptions](https://github.com/Pas-Kapli/bpp-tutorial/wiki/BPP-Assumptions)
+## [BPP assumptions and Input files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/BPP-Assumptions-and-Input-files)
 
 ## [Imap and Sequence input files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Preparing-data-for-bpp)
 
