@@ -87,8 +87,8 @@ Take a note at the definition of the `theta` parameter. The purpose of the analy
 ```
       seed =  -1
 
-      seqfile = Rokas2003-5species.phy
-      Imapfile = Rokas2003-5species-Imap.txt
+      seqfile = ../data/bpp_seqfile.txt
+      Imapfile = ../data/Imap.txt
       outfile = out.txt
       mcmcfile = mcmc.txt
 
@@ -112,7 +112,7 @@ Take a note at the definition of the `theta` parameter. The purpose of the analy
       print = 1 0 0 0
       burnin = 8000
       sampfreq = 2
-      nsample = 100000
+      nsample = 10000
 ```
 
 Download the control  file [here](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/run1/A00.bpp.ctl?token=ACIO64YBYNEJTMU67PRSSY27FCTBS)
