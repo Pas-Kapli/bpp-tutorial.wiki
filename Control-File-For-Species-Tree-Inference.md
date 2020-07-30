@@ -94,9 +94,9 @@ In the next set of parameters, we define:
                     9  7 14  2
                  ((K, C), (L, H));
   phase =   1  1  1  1
-  usedata = 1 
-  nloci = 4
+  nloci = 5
   cleandata = 1
+  usedata = 1
   model = JC69
 ```
 
@@ -125,9 +125,9 @@ The root tauprior, expresses our prior belief for he divergence we expect from t
                     9  7 14  2
                  ((K, C), (L, H));
   phase =   1  1  1  1
-  usedata = 1 
-  nloci = 4
+  nloci = 5
   cleandata = 1
+  usedata = 1
   model = JC69
 
   thetaprior = 3 0.002   # invgamma(a, b) for theta
@@ -166,9 +166,9 @@ There is no rule of how long a run should be, however, after running
                     9  7 14  2
                  ((K, C), (L, H));
   phase =   1  1  1  1
-  usedata = 1 
-  nloci = 4
+  nloci = 5
   cleandata = 1
+  usedata = 1
   model = JC69
 
   thetaprior = 3 0.002   # invgamma(a, b) for theta
