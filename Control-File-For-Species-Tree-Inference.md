@@ -24,7 +24,7 @@ For example:
 ```
   seed =  -1
 
-  seqfile = ../data/bpp_seqfile.txt
+  seqfile = ../data/bpp_sequence_file.phy
   Imapfile = ../data/Imap.txt
   outfile = out.txt
   mcmcfile = mcmc.txt
@@ -37,7 +37,7 @@ To activate the species tree search with a fixed assignment of samples to specie
 ```
   seed =  -1
 
-  seqfile = ../data/bpp_seqfile.txt
+  seqfile = ../data/bpp_sequence_file.phy
   Imapfile = ../data/Imap.txt
   outfile = out.txt
   mcmcfile = mcmc.txt
@@ -57,7 +57,7 @@ In our example, we will use the second one:
 ```
   seed =  -1
 
-  seqfile = ../data/bpp_seqfile.txt
+  seqfile = ../data/bpp_sequence_file.phy
   Imapfile = ../data/Imap.txt
   outfile = out.txt
   mcmcfile = mcmc.txt
@@ -80,7 +80,7 @@ In the next set of parameters, we define:
 ```
   seed =  -1
 
-  seqfile = ../data/bpp_seqfile.txt
+  seqfile = ../data/bpp_sequence_file.phy
   Imapfile = ../data/Imap.txt
   outfile = out.txt
   mcmcfile = mcmc.txt
@@ -111,7 +111,7 @@ The root tauprior, expresses our prior belief for he divergence we expect from t
 ```
   seed =  -1
 
-  seqfile = ../data/bpp_seqfile.txt
+  seqfile = ../data/bpp_sequence_file.phy
   Imapfile = ../data/Imap.txt
   outfile = out.txt
   mcmcfile = mcmc.txt
@@ -152,7 +152,7 @@ There is no rule of how long a run should be, however, after running
 ```
   seed =  -1
 
-  seqfile = ../data/bpp_seqfile.txt
+  seqfile = ../data/bpp_sequence_file.phy
   Imapfile = ../data/Imap.txt
   outfile = out.txt
   mcmcfile = mcmc.txt
