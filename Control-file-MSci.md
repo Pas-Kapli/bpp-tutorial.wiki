@@ -112,7 +112,7 @@ Take a note at the definition of the `theta` parameter. The purpose of the analy
       print = 1 0 0 0
       burnin = 8000
       sampfreq = 2
-      nsample = 10000
+      nsample = 50000
 ```
 
 Download the control  file [here](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/run1/A00.bpp.ctl?token=ACIO64YBYNEJTMU67PRSSY27FCTBS)
