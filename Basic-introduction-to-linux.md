@@ -91,13 +91,6 @@ What is the problem? Try the following command to find the solution:
 lkaplipa:~/linux_tutorial$ man rm 
 ```
 
-**Task2**: In your home directory create the "workshop_exercises" folder and its sub-folder as follows: 
-
-![tree](https://github.com/Pas-Kapli/assets/blob/master/tutorials/Norway2016/data/misc/tree.png)
-
-Advanced tip: Check the `-p` option in the `mkdir` man page.
-
-
 ### `cat` `less` `head` `tail` `sed` `grep`
 
 Display a text file in the terminal with `cat`:
@@ -224,7 +217,7 @@ Carabus kyushuensis
 
 **Is the output what we expect it to be?**
 
-**Task3:** sort the species names in the carabus_species.txt, find the unique ones and write them in a new file called
+**Task2:** sort the species names in the carabus_species.txt, find the unique ones and write them in a new file called
 carabus_species_sorted_uniq.txt 
 
 **Hint:** What is the difference among `sort -u`, `sort | uniq` and `uniq` 
