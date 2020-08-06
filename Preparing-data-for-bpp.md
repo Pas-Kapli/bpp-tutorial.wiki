@@ -87,14 +87,14 @@ In a folder containing the desired phylip alignments, we run the following for l
 Download a zip folder containing the [four alignment files](https://github.com/Pas-Kapli/bpp-tutorial/raw/master/A01_Frogs/data/individual_loci.zip)
 
 ```
-for i in *phy; do cat ${i}; printf '\n%.0s' {1..2}; done > bpp_sequence_file.phy
+for i in *phy; do cat ${i}; printf '\n%.0s' {1..2}; done > bpp_seqfile.txt
 ```
 
 Next, we want to change the sample names according to the BPP sequence format. That is easily done using bash with a `sed` command.
 
 To rename a single species the command would look like this:
 ```
-sed -i "s/^SampleName /\^SampleName/g" bpp_sequence_file.phy
+sed -i "s/^SampleName /\^SampleName/g" bpp_seqfile.txt
 ```
 
 Download a bash script with the `sed` commands for the frog data [rename_frog_seqfile.sh](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/individual_loci/rename_frog_seqfile.sh?token=ACIO645ZPKCWUJQR3LETU727FCQZW)
