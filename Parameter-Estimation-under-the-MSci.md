@@ -23,4 +23,4 @@ We assume the following MSC with introgression model:
 
 The Imap and the sequence files are prepared in exactly the same way as we described [before](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Preparing-data-for-bpp). 
 
-## Next, we learn how to [prepare the control file for MSci parameter estimation analysis](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-file-MSCi/_edit)
+## Next, we learn how to [prepare the control file for MSci parameter estimation analysis](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-file-MSCi/)
