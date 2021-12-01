@@ -95,7 +95,7 @@ In the next set of parameters, we define:
                  ((K, C), (L, H));
   phase =   1  1  1  1
   nloci = 5
-  cleandata = 1
+  cleandata = 0
   usedata = 1
   model = JC69
 ```
@@ -126,7 +126,7 @@ The root tauprior, expresses our prior belief for he divergence we expect from t
                  ((K, C), (L, H));
   phase =   1  1  1  1
   nloci = 5
-  cleandata = 1
+  cleandata = 0
   usedata = 1
   model = JC69
 
@@ -168,7 +168,7 @@ There is no rule of how long a run should be, however, after running
   phase =   1  1  1  1
   nloci = 5         * number of data sets in seqfile
   cleandata = 1     * remove sites with ambiguity data (1:yes, 0:no)
-  usedata = 1       * 0: no data (prior); 1:seq like
+  usedata = 0       * 0: no data (prior); 1:seq like
   model = JC69
 
   thetaprior = 3 0.002   # invgamma(a, b) for theta. Does not estimate theta
