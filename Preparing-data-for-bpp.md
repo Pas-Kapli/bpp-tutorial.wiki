@@ -117,6 +117,17 @@ chmod +x rename_frog_seqfile.sh
 ./rename_frog_seqfile.sh bpp_seqfile.txt
 ```
 
+After checking the file with `less` we move it one folder back:
+```
+mv bpp_seqfile.txt ../
+cd ../
+ls
+bpp_seqfile.txt  Imap.txt  individual_loci
+```
+
+
 If for any reason you haven't managed to create it here is the formatted [Seqfile](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/bpp_seqfile.txt?token=ACIO64ZJ5VY3B4T73R2V4IC7FCQ6K) for BPP
+
+We now have two of the three input files for bpp, the Imap.txt and the bpp_seqfile.txt. 
 
 ## Next, learn how to format the control file for [Species Tree inference](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-For-Species-Tree-Inference)
