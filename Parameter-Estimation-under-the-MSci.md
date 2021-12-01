@@ -18,7 +18,7 @@ We assume the following MSC with introgression model:
 
 **Prepare for the exercise:**
 
-1.  Create a folder named `A00_Yeast` and in that folder create the folders `data` `run1` `run2`.
+1.  Create a folder named `A00` and navigate into it.
 2.  Download the corresponding [Imap.txt](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/Imap.txt) and [bpp_seqfile.txt](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/bpp_seqfile.txt) and store them in you working directory
 
 ```
