@@ -46,7 +46,7 @@ wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/d
 To create the network in newick under this description we execute:
 
 ```
-bpp --msci-create file.txt
+bpp --msci-create msci_net.txt
 ```
 
 The extended newick representation of the network is:
