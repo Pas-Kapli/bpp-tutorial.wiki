@@ -19,7 +19,12 @@ We assume the following MSC with introgression model:
 **Prepare for the exercise:**
 
 1.  Create a folder named `A00_Yeast` and in that folder create the folders `data` `run1` `run2`.
-2.  Download the corresponding [Imap.txt](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/Imap.txt?token=ACIO64Y3AZSXVRNHCEO7JA27FCTHQ) and [bpp_seqfile.txt](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/bpp_seqfile.txt?token=ACIO64Y4BHWYMUQPGDGT3HC7FCTJM) and store them in the `data` directory
+2.  Download the corresponding [Imap.txt](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/Imap.txt) and [bpp_seqfile.txt](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/bpp_seqfile.txt) and store them in you working directory
+
+```
+wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/Imap.txt
+wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/bpp_seqfile.txt
+```
 
 The Imap and the sequence files are prepared in exactly the same way as we described [before](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Preparing-data-for-bpp). 
 
