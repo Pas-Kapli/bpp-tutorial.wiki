@@ -99,7 +99,13 @@ To visualise the best or majority-rule consensus tree, copy and paste it in a tx
 ### Next steps:
 1. Re-run bpp a couple of times, try increasing the `nsample`, the `samplefreq` and the `burnin` to see if the posterior of the best tree increases. 
 
-**!Create a new folder for every new run you do, otherwise your previous results will be overwritten!**
+**!!!Before re-runing bpp** store your output files in a folder otherwise by rerunning you will overwrite them. Example commands:
+
+```
+mkdir run1
+cp A01.bpp.ctl bpp_seqfile.txt Imap.txt run1/
+mv mcmc.txt out.txt SeedUsed run1/
+```
 
 2. Run Astral for comparison:
 
