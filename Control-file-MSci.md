@@ -119,10 +119,10 @@ Take a note at the definition of the `theta` parameter. The purpose of the analy
       nsample = 50000
 ```
 
-Download the control file from this [link](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/run1/A00.bpp.ctl) or with wget:
+Download the control file from this [link](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/A00.bpp.ctl) or with wget:
 
 ```
-wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/run1/A00.bpp.ctl
+wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/A00.bpp.ctl
 ```
 
 ## Next, [run BPP and checkout the output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-files-MSci)
