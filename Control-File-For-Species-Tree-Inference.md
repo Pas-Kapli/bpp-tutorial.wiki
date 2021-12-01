@@ -179,7 +179,7 @@ There is no rule of how long a run should be, however, after running
   sampfreq = 2
   nsample = 30000
 ```
-Download the [control file here](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/run1/A01.bpp.ctl)
+Download the control file from this [link](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/run1/A01.bpp.ctl) or with `wget`:
 
 ```
 wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/run1/A01.bpp.ctl
