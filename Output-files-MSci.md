@@ -59,11 +59,6 @@ ESS*      1436.575	1640.948	5787.539	9752.434	4751.187	1835.736	682.2608	5128.24
 Eff*      0.014366	0.016409	0.057875	0.097524	0.047512	0.018357	0.006823	0.051282	0.043615	0.076050	0.061519	0.051282	0.015809	0.051159
 ```
 
-Illustration of the yeast phylogeny based on these results. 
-
-!!! USE figure from paper
-
-
 To verify the reliability of the results it would be necessary to repeat the analysis at least one more time. 
 
 ## Next, learn how to [run the analysis faster check by using parallel computations](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parallelization-and-Checkpointing)
