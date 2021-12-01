@@ -16,10 +16,10 @@ SampleName10 SpeciesName
 ```
 *The spaces between the `SampleName` and the `SpeciesName` can be space(s) or tab(s) or a mixture of the two characters. 
 
-Download the Imap file for the Brown Frogs [Imap.txt.](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/Imap.txt?token=ACIO6452RZHKT5ADDWJX2PS7FCQKG)
+Download the Imap file for the Brown Frogs [Imap.txt.](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/Imap.txt)
 
 ```
-wget -cO - https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/Imap.txt?token=ACIO6452RZHKT5ADDWJX2PS7FCQKG > Imap.txt
+wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/Imap.txt
 ```
 
 ## Sequence file
@@ -109,10 +109,10 @@ To rename a single species the command would look like this:
 sed -i "s/^SampleName /\^SampleName/g" bpp_seqfile.txt
 ```
 
-Download a bash script with the `sed` commands for the frog data [rename_frog_seqfile.sh](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/individual_loci/rename_frog_seqfile.sh?token=ACIO645ZPKCWUJQR3LETU727FCQZW) and execute it with the following commands:
+Download a bash script with the `sed` commands for the frog data [rename_frog_seqfile.sh](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/individual_loci/rename_frog_seqfile.sh) and execute it with the following commands:
 
 ```
-wget -cO - https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/individual_loci/rename_frog_seqfile.sh?token=ACIO645ZPKCWUJQR3LETU727FCQZW > rename_frog_seqfile.sh
+wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/individual_loci/rename_frog_seqfile.sh
 chmod +x rename_frog_seqfile.sh
 ./rename_frog_seqfile.sh bpp_seqfile.txt
 ```
@@ -126,7 +126,7 @@ bpp_seqfile.txt  Imap.txt  individual_loci
 ```
 
 
-If for any reason you haven't managed to create it here is the formatted [Seqfile](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/bpp_seqfile.txt?token=ACIO64ZJ5VY3B4T73R2V4IC7FCQ6K) for BPP
+If for any reason you haven't managed to create it here is the formatted [Seqfile](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/bpp_seqfile.txt) for BPP
 
 We now have two of the three input files for bpp, the Imap.txt and the bpp_seqfile.txt. 
 
