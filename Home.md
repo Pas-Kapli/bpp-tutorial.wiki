@@ -14,7 +14,7 @@
 
 ### [Output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
 
-## Parameter Estimation under the MSci for five *Saccharomyces* species
+## Parameter Estimation under the MSci for 5 *Saccharomyces* species
 
 ### [Baground information](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parameter-Estimation-under-the-MSCi)
 
