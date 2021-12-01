@@ -37,7 +37,11 @@ define R as Scer,Sbay
 hybridization Sbay R, Skud C as H D tau=yes,no phi=0.4
 ```
 
-A txt version of the file above is [here](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/msci_net.txt?token=ACIO644JG24W66PZG3K3OIS7FCS2E)
+A txt version of the file above is [here](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/msci_net.txt)
+
+```
+wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/data/msci_net.txt
+```
 
 To create the network in newick under this description we execute:
 
@@ -115,6 +119,10 @@ Take a note at the definition of the `theta` parameter. The purpose of the analy
       nsample = 50000
 ```
 
-Download the control  file [here](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/run1/A00.bpp.ctl?token=ACIO64YBYNEJTMU67PRSSY27FCTBS)
+Download the control file from this [link](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/run1/A00.bpp.ctl) or with wget:
+
+```
+wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A00_Yeast/run1/A00.bpp.ctl
+```
 
 ## Next, [run BPP and checkout the output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-files-MSci)
