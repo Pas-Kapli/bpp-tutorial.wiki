@@ -99,6 +99,8 @@ To visualise the best or majority-rule consensus tree, copy and paste it in a tx
 ### Next steps:
 1. Re-run bpp a couple of times, try increasing the `nsample`, the `samplefreq` and the `burnin` to see if the posterior of the best tree increases. 
 
+**!Create a new folder for every new run you do, otherwise your previous results will be overwritten!**
+
 2. Run Astral for comparison:
 
 First, we need to infer a gene-tree per individual locus and write them all in a single file:
