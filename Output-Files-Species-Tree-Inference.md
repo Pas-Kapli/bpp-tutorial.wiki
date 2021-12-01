@@ -97,7 +97,31 @@ To visualise the best or majority-rule consensus tree, copy and paste it in a tx
 **To assess the reliability of the results we should repeat the analysis at least once.**
 
 ### Next steps:
-Re-run bpp a couple of times, try increasing the `nsample`, the `samplefreq` and the `burnin` to see if the posterior of the best tree increases. 
+1. Re-run bpp a couple of times, try increasing the `nsample`, the `samplefreq` and the `burnin` to see if the posterior of the best tree increases. 
 
+2. Run Astral for comparison:
+
+First, we need to infer a gene-tree per individual locus and write them all in a single file:
+```
+cd individual_loci
+for i in locus*; do ~/phylogeny/raxml-ng/bin/raxml-ng --msa $i --model JC --threads 1; done
+cat *bestTree > ml_trees.tre
+```
+
+As we saw earlier, in this dataset we have multiple samples per species. In this case Astral also requires a mapping file of the samples to the corresponding species, the format of the file looks like this:
+```
+species_name:individual_1,individual_2,...
+species_name:individual_1,individual_2,...
+```
+
+Download the [astral map](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/aux/astral_map.txt) file in your folder:
+```
+wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/aux/astral_map.txt
+```
+
+Finally, run Astral:
+```
+astral -i ml_trees.tre -a astral_map.txt -o astral_tree.tre
+```
 
 ## Next, learn how to [estimate model parameters under the MSci model](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parameter-Estimation-under-the-MSCi)
