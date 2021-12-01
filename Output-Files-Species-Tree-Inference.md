@@ -2,7 +2,7 @@
 The following command executes BPP with the `A01.bpp.ctl` control file. 
 
 ```
-$ ~/GIT/bpp/src/bpp --cfile A01.bpp.ctl
+$ bpp --cfile A01.bpp.ctl
 ```
 
 # Outputs files:
