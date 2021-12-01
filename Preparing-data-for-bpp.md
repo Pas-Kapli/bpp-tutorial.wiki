@@ -124,10 +124,8 @@ cd ../
 ls
 bpp_seqfile.txt  Imap.txt  individual_loci
 ```
-
+We now have two of the three input files for bpp, the Imap.txt and the bpp_seqfile.txt. 
 
 If for any reason you haven't managed to create it here is the formatted [Seqfile](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/bpp_seqfile.txt) for BPP
-
-We now have two of the three input files for bpp, the Imap.txt and the bpp_seqfile.txt. 
 
 ## Next, learn how to format the control file for [Species Tree inference](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Control-File-For-Species-Tree-Inference)
