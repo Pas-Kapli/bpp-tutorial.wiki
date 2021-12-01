@@ -96,4 +96,8 @@ To visualise the best or majority-rule consensus tree, copy and paste it in a tx
 
 **To assess the reliability of the results we should repeat the analysis at least once.**
 
+### Next steps:
+Re-run bpp a couple of times, try increasing the `nsample`, the `samplefreq` and the `burnin` to see if the posterior of the best tree increases. 
+
+
 ## Next, learn how to [estimate model parameters under the MSci model](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parameter-Estimation-under-the-MSCi)
