@@ -145,7 +145,7 @@ Here we specify how many MCMC steps we want to perform.
 
 3. `burnin` is the initial MCMC samples before sampling takes place. 
 
-The total number of MCMC iterations performed in this example are 208000 (i.e., burnin + samplefreq*nsample)
+The total number of MCMC iterations performed in this example is 68000 (i.e., burnin + samplefreq*nsample)
 
 There is no rule of how long a run should be, however, after running 
 
@@ -179,6 +179,11 @@ There is no rule of how long a run should be, however, after running
   sampfreq = 2
   nsample = 30000
 ```
-Download the [control file here](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/run1/A01.bpp.ctl?token=ACIO64YYJM7L2A3DT7UFSAC7FCRQY)
+Download the [control file here](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/run1/A01.bpp.ctl)
+
+```
+wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/run1/A01.bpp.ctl
+```
+
 
 ## Next, [run the analysis and check the output files](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Output-Files-Species-Tree-Inference)
