@@ -92,8 +92,8 @@ Download a zip folder containing the [four alignment files](https://github.com/P
 ```
 wget https://github.com/Pas-Kapli/bpp-tutorial/raw/master/A01_Frogs/data/individual_loci.zip
 unzip individual_loci.zip
-rm individual_loci
-cd individual loci
+rm individual_loci.zip
+cd individual_loci
 for i in *phy; do cat ${i}; printf '\n%.0s' {1..2}; done > bpp_seqfile.txt
 ```
 Explore the new file with `less`:
