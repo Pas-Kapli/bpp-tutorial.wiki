@@ -112,7 +112,8 @@ Take a note at the definition of the `theta` parameter. The purpose of the analy
       thetaprior = 3 0.04 e  # invgamma(a, b) for theta. With "e" theta parameters are estimated
       tauprior = 3 0.2       # invgamma(a, b) for root tau & Dirichlet(a) for other tau's
       phiprior = 1 1         # beta(a, b) for phi in the MSci model
-
+      
+      finetune = 1
       print = 1 0 0 0   * MCMC samples, locusrate, heredityscalars Genetrees
       burnin = 8000
       sampfreq = 2
