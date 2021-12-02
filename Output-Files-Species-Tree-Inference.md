@@ -129,7 +129,7 @@ wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/aux/astral_
 
 Finally, run Astral:
 ```
-astral -i ml_trees.tre -a astral_map.txt -o astral_tree.tre
+java -jar Share/Astral/astral.5.7.8.jar -i ml_trees.tre -a astral_map.txt -o astral_tree.tre
 ```
 
 ## Next, learn how to [estimate model parameters under the MSci model](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parameter-Estimation-under-the-MSCi)
