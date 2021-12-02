@@ -167,8 +167,8 @@ There is no rule of how long a run should be, however, after running
                  ((K, C), (L, H));
   phase =   1  1  1  1
   nloci = 5         * number of data sets in seqfile
-  cleandata = 1     * remove sites with ambiguity data (1:yes, 0:no)
-  usedata = 0       * 0: no data (prior); 1:seq like
+  cleandata = 0     * remove sites with ambiguity data (1:yes, 0:no)
+  usedata = 1       * 0: no data (prior); 1:seq like
   model = JC69
 
   thetaprior = 3 0.002   # invgamma(a, b) for theta. Does not estimate theta
