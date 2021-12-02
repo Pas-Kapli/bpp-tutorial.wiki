@@ -104,10 +104,12 @@ Move up and down with Page-Up/Down, quit with `q`
 
 Next, we want to change the sample names according to the BPP sequence format. That is easily done using bash with a `sed` command.
 
-To rename a single species the command would look like this:
+To rename a single species the syntax of the command would look like this (**but do not run the command**):
 ```
 sed -i "s/^SampleName /\^SampleName/g" bpp_seqfile.txt
 ```
+**Optional explanantion**: The command replaces every occurrence of 'SampleName' that appears at the beginning of a line by '^SampleName'. The command is a 'search and replace' and searches the first part between the '/ ... /' and replaces it with the second part between '/ ... /'.  The first ^ character means "start of line", i.e. we want to only match 'SampleName' that appears at the beginning of the line. The second ^ symbol appears as '\^'. The backslash (\\) negates the effect of ^ and turns it into a symbol rather than an action.
+
 
 Download a bash script with the `sed` commands for the frog data [rename_frog_seqfile.sh](https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/A01_Frogs/data/individual_loci/rename_frog_seqfile.sh) and execute it with the following commands:
 
