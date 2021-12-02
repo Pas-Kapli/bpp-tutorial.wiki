@@ -112,7 +112,7 @@ mv mcmc.txt out.txt SeedUsed run1/
 First, we need to infer a gene-tree per individual locus and write them all in a single file:
 ```
 cd individual_loci
-for i in locus*; do ~/phylogeny/raxml-ng/bin/raxml-ng --msa $i --model JC --threads 1; done
+for i in locus*; do raxml-ng --msa $i --model JC --threads 1; done
 cat *bestTree > ml_trees.tre
 ```
 
@@ -129,7 +129,7 @@ wget https://raw.githubusercontent.com/Pas-Kapli/bpp-tutorial/master/aux/astral_
 
 Finally, run Astral:
 ```
-java -jar Share/Astral/astral.5.7.8.jar -i ml_trees.tre -a astral_map.txt -o astral_tree.tre
+java -jar ~/Share/Astral/astral.5.7.8.jar -i ml_trees.tre -a astral_map.txt -o astral_tree.tre
 ```
 
 ## Next, learn how to [estimate model parameters under the MSci model](https://github.com/Pas-Kapli/bpp-tutorial/wiki/Parameter-Estimation-under-the-MSCi)
